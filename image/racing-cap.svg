@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Racing Cap"><svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+
+  <rect width="200" height="200" rx="16" fill="#ef4444"/>  <defs>
+
+  <g fill="#fff">    <pattern id="checker" width="40" height="40" patternUnits="userSpaceOnUse">
+
+    <path d="M40 120h120l-10 10H50z"/>      <rect width="20" height="20" fill="#000"/>
+
+    <rect x="60" y="70" width="80" height="40" rx="8"/>      <rect x="20" width="20" height="20" fill="#fff"/>
+
+    <path d="M60 70l20 20 20-20 20 20 20-20" stroke="#ef4444" stroke-width="6" fill="none"/>      <rect y="20" width="20" height="20" fill="#fff"/>
+
+  </g>      <rect x="20" y="20" width="20" height="20" fill="#000"/>
+
+  <text x="100" y="180" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16">Racing Cap</text>    </pattern>
+
+</svg>  </defs>
+
+  <rect width="100%" height="100%" fill="url(#checker)"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#111827">
+    <rect x="0" y="520" width="800" height="80" fill="rgba(255,255,255,0.9)"/>
+    <text x="400" y="565" font-size="38" font-weight="700">Racing Edition Cap</text>
+  </g>
+</svg>

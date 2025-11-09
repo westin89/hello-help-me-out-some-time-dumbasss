@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Fully Custom Cap"><svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+
+  <rect width="200" height="200" rx="16" fill="#111827"/>  <rect width="100%" height="100%" fill="#fff7ed"/>
+
+  <g fill="#fff">  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#7c2d12">
+
+    <rect x="40" y="70" width="120" height="60" rx="12"/>    <text x="400" y="280" font-size="40" font-weight="700">Fully Custom Design</text>
+
+    <circle cx="70" cy="100" r="8" fill="#111827"/>    <text x="400" y="325" font-size="18" fill="#9a3412">Specs, logo, color & more</text>
+
+    <circle cx="130" cy="100" r="8" fill="#111827"/>  </g>
+
+  </g></svg>
+
+  <text x="100" y="180" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16">Fully Custom Cap</text>
+</svg>

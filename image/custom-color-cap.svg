@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Custom Color Cap"><svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+
+  <defs>  <defs>
+
+    <linearGradient id="cc" x1="0" x2="1" y1="0" y2="1">    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+      <stop offset="0%" stop-color="#fde047"/>      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+
+      <stop offset="100%" stop-color="#f97316"/>      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+
+    </linearGradient>      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+
+  </defs>    </linearGradient>
+
+  <rect width="200" height="200" rx="16" fill="url(#cc)"/>  </defs>
+
+  <g fill="#fff">  <rect width="100%" height="100%" fill="url(#grad)"/>
+
+    <rect x="60" y="110" width="80" height="20" rx="6"/>  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#fff">
+
+  </g>    <rect x="0" y="520" width="800" height="80" fill="rgba(0,0,0,0.35)"/>
+
+  <text x="100" y="180" text-anchor="middle" fill="#111827" font-family="Arial" font-size="16">Custom Color Cap</text>    <text x="400" y="565" font-size="36" font-weight="700">Custom Color Cap</text>
+
+</svg>  </g>
+
+</svg>

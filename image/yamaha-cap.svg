@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Yamaha Cap"><svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+
+  <rect width="200" height="200" rx="16" fill="#0ea5e9"/>  <rect width="100%" height="100%" fill="#e9eef3"/>
+
+  <g fill="#fff">  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#2c3e50">
+
+    <path d="M60 120c10-25 30-38 40-40 10 2 30 15 40 40l-10 6c-9-20-23-29-30-30-7 1-21 10-30 30z"/>    <text x="400" y="280" font-size="42" font-weight="700">Yamaha Cap</text>
+
+    <circle cx="100" cy="70" r="20" fill="#0369a1"/>    <text x="400" y="330" font-size="18" fill="#546e7a">Placeholder image</text>
+
+  </g>  </g>
+
+  <text x="100" y="180" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16">Yamaha Cap</text></svg>
+
+</svg>
